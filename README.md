@@ -194,3 +194,7 @@ If you find this project useful, please consider to cite our paper. Thank you!
   year={2022}
 }
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
